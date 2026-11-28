@@ -1,0 +1,55 @@
+# ---------------------------------------------------------------
+# LAUNCH SWITCH: keep `false` until Eric approves publication.
+# false -> <meta robots noindex,nofollow> everywhere + robots.txt Disallow: /
+# true  -> indexable, robots.txt allows crawling and points to sitemap.xml
+# ---------------------------------------------------------------
+launched: false
+
+title: TEKTELIC blogs
+site_name: TEKTELIC Latvija
+description: Raksti par LoRaWAN, IoT sensoriem un bezvadu monitoringu Latvijā.
+lang: lv
+locale: lv_LV
+url: https://blog.tektelic.lv
+baseurl: ''
+main_site: https://tektelic.lv
+contact_url: https://tektelic.lv/#contact
+privacy_url: https://tektelic.lv/privatuma-politika
+legal_entity: 0g Baltics SIA
+legal_lines: []
+contact_email: info@0gbaltics.com
+contact_phone: +371 28 650 996
+og_image: /assets/img/og-default.png
+nav:
+- label: Produkti
+  url: https://tektelic.lv/produkti
+- label: Risinājumi
+  url: https://tektelic.lv/risinajumi
+- label: Par mums
+  url: https://tektelic.lv/par-mums
+t:
+  blog: Blogs
+  skip: Pāriet uz saturu
+  back_to_blog: Uz blogu
+  read_more: Lasīt tālāk
+  empty_title: Drīzumā
+  empty_text: Šeit drīzumā parādīsies raksti par LoRaWAN, IoT un bezvadu monitoringu.
+  cta_title: Plānojat IoT projektu?
+  cta_text: Pastāstiet par savu projektu — palīdzēsim izvēlēties piemērotās LoRaWAN vārtejas un sensorus.
+  cta_button: Pieprasīt piedāvājumu
+  footer_tagline: LoRaWAN vārtejas un sensori komerciāliem IoT risinājumiem Latvijā.
+  footer_links: Saites
+  footer_operator: Operators
+  privacy: Privātuma politika
+  copyright: TEKTELIC ir ražotāja preču zīme. Visas tiesības aizsargātas.
+  not_found: Lapa nav atrasta.
+permalink: /:title/
+timezone: Europe/Riga
+markdown: kramdown
+future: false
+exclude:
+- README.md
+- LICENSE
+- Gemfile
+- Gemfile.lock
+- node_modules

@@ -1,0 +1,29 @@
+---
+layout: default
+---
+<h1>{{ site.title }}</h1>
+<p class="lead">{{ site.description }}</p>
+{% if site.posts.size == 0 %}
+<div class="empty">
+  <h2>{{ site.t.empty_title }}</h2>
+  <p>{{ site.t.empty_text }}</p>
+  <a class="btn" href="{{ site.main_site }}">{{ site.main_site | remove: 'https://' }}</a>
+</div>
+{% else %}
+<ul class="posts">
+  {%- for post in site.posts %}
+  <li class="post-card">
+    {%- if post.image %}
+    {%- assign thumb = post.image %}{%- unless thumb contains '://' %}{% assign thumb = thumb | relative_url %}{% endunless %}
+    <a href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ thumb }}" alt="" loading="lazy"></a>
+    {%- endif %}
+    <div>
+      <p class="meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%d.%m.%Y' }}</time></p>
+      <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+      <p>{{ post.description }}</p>
+      <a class="more" href="{{ post.url | relative_url }}">{{ site.t.read_more }} →</a>
+    </div>
+  </li>
+  {%- endfor %}
+</ul>
+{% endif %}

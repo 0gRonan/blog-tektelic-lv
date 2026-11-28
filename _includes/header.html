@@ -1,0 +1,13 @@
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="{{ site.main_site }}" aria-label="TEKTELIC – {{ site.main_site | remove: 'https://' }}">
+      <img src="{{ '/assets/img/logo.webp' | relative_url }}" alt="TEKTELIC" width="311" height="85">
+    </a>
+    <nav class="main-nav" aria-label="Navigation">
+      {%- for item in site.nav %}
+      <a href="{{ item.url }}"{% if item.current %} aria-current="page"{% endif %}>{{ item.label }}</a>
+      {%- endfor %}
+    </nav>
+    <a class="btn" href="{{ site.contact_url }}">{{ site.t.cta_button }}</a>
+  </div>
+</header>
