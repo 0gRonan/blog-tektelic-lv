@@ -2,7 +2,7 @@
 layout: post
 title: "AMR vai AMI: kā izvēlēties viedo skaitītāju nolasīšanu"
 description: "Kā atšķiras brauciena nolasīšana (AMR) no pastāvīga AMI tīkla, ko tas nozīmē noplūdēm un kā LoRaWAN savieno skaitītājus."
-date: 2026-11-29 11:00:00 +0200
+date: 2026-11-29 09:00:00 +0200
 slug: amr-vai-ami-vieda-skaititaju-nolasissana
 lang: lv
 category: "Ceļvedis"
