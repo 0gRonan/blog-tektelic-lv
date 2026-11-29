@@ -15,6 +15,11 @@
 <meta name="robots" content="noindex, nofollow">
 {%- endunless %}
 <link rel="canonical" href="{{ canonical }}">
+{%- if page.translations %}
+{%- for pair in page.translations %}
+<link rel="alternate" hreflang="{{ pair[0] }}" href="{{ pair[1] }}">
+{%- endfor %}
+{%- endif %}
 <link rel="alternate" type="application/atom+xml" title="{{ site.title | escape }}" href="{{ '/feed.xml' | prepend: site.url }}">
 <link rel="icon" type="image/png" href="{{ '/assets/img/icon.png' | relative_url }}">
 <link rel="preload" href="{{ '/assets/fonts/raleway-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>

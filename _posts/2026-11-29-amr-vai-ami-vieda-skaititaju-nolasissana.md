@@ -6,8 +6,15 @@ date: 2026-11-29 09:00:00 +0200
 slug: amr-vai-ami-vieda-skaititaju-nolasissana
 lang: lv
 category: "Ceļvedis"
+image: /assets/img/posts/amr-ami-smart-metering.webp
+image_alt: "Ūdens skaitītāju nolasīšana un viedās uzskaites tīkls"
+image_source: https://tektelic.com/expertise/amr-or-ami-which-to-choose-for-smart-metering/
+translations:
+  lt: https://blog.tektelic.lt/amr-ar-ami-ismanieji-skaitikliai/
+  lv: https://blog.tektelic.lv/amr-vai-ami-vieda-skaititaju-nolasissana/
+  et: https://tektelic.ee/blogi/amr-voi-ami-nutikas-arvestus/
+  fi: https://tektelic.fi/blogi/amr-vai-ami-alykas-mittarointi/
 ---
-
 Katram ūdens, gāzes, elektroenerģijas vai siltumapgādes uzņēmumam vajag ticamus patēriņa datus rēķiniem, pieprasījumam, novirzēm un tīkla plānošanai. Kad skaitītāji ir izkaisīti pa ēkām, pazemes akām un attāliem punktiem, rodas jautājums, kā šos datus savākt. Divas izplatītas arhitektūras ir automatizētā skaitītāju nolasīšana (AMR) un uzlabotā uzskaites infrastruktūra (AMI). Abas samazina nepieciešamību katrā punktā lasīt rādījumu ar aci. Galvenā atšķirība ir ceļš, pa kuru dati nonāk pie uzņēmuma.
 
 ## AMR: tiek automatizēta nolasīšana, nevis maršruts
@@ -38,4 +45,4 @@ Labi izveidots AMI tīkls ļauj saņemt vairākus atjauninājumus dienā, paman�
 
 TEKTELIC produktus Latvijā piegādā 0g Baltics SIA. Ja vērtējat pāreju no brauciena nolasīšanas uz fiksētu tīklu, palīdzēsim izvēlēties vārtejas un sensorus jūsu teritorijai.
 
-Avots: [TEKTELIC](https://tektelic.com/expertise/amr-or-ami-which-to-choose-for-smart-metering/)
+Avots un foto: [TEKTELIC](https://tektelic.com/expertise/amr-or-ami-which-to-choose-for-smart-metering/)
