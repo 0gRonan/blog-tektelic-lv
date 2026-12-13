@@ -15,7 +15,7 @@ layout: default
   <li class="post-card">
     {%- if post.image %}
     {%- assign thumb = post.image %}{%- unless thumb contains '://' %}{% assign thumb = thumb | relative_url %}{% endunless %}
-    <a href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ thumb }}" alt="" loading="lazy"></a>
+    <a href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ thumb }}" alt="{{ post.title | escape }}" loading="lazy"></a>
     {%- endif %}
     <div>
       <p class="meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%d.%m.%Y' }}</time></p>
