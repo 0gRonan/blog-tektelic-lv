@@ -1,0 +1,30 @@
+# TEKTELIC blogs
+
+> Raksti par LoRaWAN, IoT sensoriem un bezvadu monitoringu Latvijā.
+
+Language: Latviešu (lv). Site: https://blog.tektelic.lv/
+
+## English summary
+
+TEKTELIC Latvija blog — Latvian articles about LoRaWAN, IoT sensors and wireless monitoring in Latvia.
+
+## Contact
+
+- Email: info@0gbaltics.com
+- Phone: +37128650996
+
+## Key pages
+
+- [TEKTELIC blogs](https://blog.tektelic.lv/): Raksti par LoRaWAN, IoT sensoriem un bezvadu monitoringu Latvijā.
+- [Temperatūras monitorings bez mākoņa: sistēma uz jūsu servera | TEKTELIC blogs](https://blog.tektelic.lv/temperaturas-monitorings-bez-makona/): Kāpēc uzņēmumi uztur LoRaWAN temperatūras un mitruma monitoringu uz sava servera: arhitektūra, trauksmes un ieviešana bez abonementa.
+- [Enerģijas taupīšana ēkās: LoRaWAN sensori, kas papildina esošo BMS | TEKTELIC blogs](https://blog.tektelic.lv/energijas-taupisana-ekas-lorawan-bms/): Kā CO2, klātbūtnes un temperatūras LoRaWAN sensori palīdz samazināt apkures, ventilācijas un apgaismojuma izmaksas, nemainot esošo BMS.
+- [WBGT sensors: kāpēc ar gaisa temperatūru vien nepietiek karstuma riska novērtēšanai | TEKTELIC blogs](https://blog.tektelic.lv/wbgt-sensors-karstuma-stress/): Kas ir WBGT, kā to mēra un kāpēc ar temperatūras sensoru vien nepietiek karstuma stresa novērtēšanai. TEKTELIC LoRaWAN WBGT sensors.
+- [LoRaWAN vārtejas zibensaizsardzība: iebūvēta vai pievienota | TEKTELIC blogs](https://blog.tektelic.lv/lorawan-vartejas-zibensaizsardziba/): Kāpēc divas āra vārtejas var abas būt „aizsargātas pret zibeni“, bet negaisā uzvesties atšķirīgi, un ko jautāt pirms pirkuma.
+- [Kā izvēlēties augsnes mitruma sensoru | TEKTELIC blogs](https://blog.tektelic.lv/augsnes-mitruma-sensori-ka-izveleties/): Ar ko atšķiras tilpuma ūdens saturs un augsnes ūdens spriegums, kādā dziļumā montēt sensoru un kā LoRaWAN nodod datus no lauka.
+- [AMR vai AMI: kā izvēlēties viedo skaitītāju nolasīšanu | TEKTELIC blogs](https://blog.tektelic.lv/amr-vai-ami-vieda-skaititaju-nolasissana/): Kā atšķiras brauciena nolasīšana (AMR) no pastāvīga AMI tīkla, ko tas nozīmē noplūdēm un kā LoRaWAN savieno skaitītājus.
+- [Aktīvu izsekošana: BLE un GNSS atkarībā no lietojuma | TEKTELIC blogs](https://blog.tektelic.lv/aktivu-izsekosana-ble-un-gnss/): Kad izmantot BLE, kad GNSS un kad Wi-Fi izsekošanai — un kā izvēlēties starp SPARROW, STORK un ORCA atkarībā no vides.
+- [Temperatūras un aukstuma ķēdes monitorings | TEKTELIC blogs](https://blog.tektelic.lv/temperaturas-un-aukstuma-kedes-monitorings/): Kā ar LoRaWAN temperatūras sensoriem un ārējām zondēm nepārtraukti uzraudzīt ledusskapjus, saldētavas un aukstuma ķēdi.
+- [Ūdens noplūžu noteikšana ēkās: kā pasargāt telpas | TEKTELIC blogs](https://blog.tektelic.lv/udens-nopludes-noteiksana-ekas/): Kā ar LoRaWAN sensoriem un ūdens noplūdes zondēm agrīni konstatēt noplūdes serveru un tehniskajās telpās, pirms rodas nopietni bojājumi.
+- [BREEZE un BREEZE-V: atšķirības un izvēle pēc vajadzības | TEKTELIC blogs](https://blog.tektelic.lv/breeze-un-breeze-v-atskiribas/): BREEZE un BREEZE-V mēra vienu un to pašu gaisa kvalitāti, taču atšķiras ar klātbūtnes noteikšanu. Kā izvēlēties pareizo modeli.
+- [CO₂ monitorings skolās un birojos: kāpēc un kā | TEKTELIC blogs](https://blog.tektelic.lv/co2-monitorings-skolas-un-birojos/): Kāpēc CO₂ līmenis ietekmē koncentrēšanos un labsajūtu, un kā ar LoRaWAN sensoriem to nepārtraukti mērīt skolās un birojos.
+- [Kā izvēlēties LoRaWAN vārteju projektam Latvijā | TEKTELIC blogs](https://blog.tektelic.lv/ka-izveleties-lorawan-varteju/): Praktisks ceļvedis LoRaWAN vārtejas izvēlei: iekštelpu vai āra izvietojums, kanālu skaits, aizsardzības klase un savienojums ar tīkla serveri.
